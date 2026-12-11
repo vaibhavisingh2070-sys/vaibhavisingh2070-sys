@@ -11,7 +11,7 @@
 - 🎓 Pursuing **Bachelor of Computer Applications (AI & Data Science)** at Amity University Ranchi.
 - 💻 Building full-stack web applications and AI-powered tools using **Java (Spring Boot)**, **Python**, **SQL**, and **JavaScript**.
 - 🧠 Strengthening core fundamentals in **Data Structures & Algorithms**, **Object-Oriented Programming**, and **Relational Databases**.
-- 🚀 **Open to Work:** Actively seeking paid internships (Remote / On-site) in **Software Engineering**, **Java/Backend Development**, or **Python & Data Analytics**.
+- 🚀 **Open to Work:** Actively seeking internships (Remote / On-site) in **Software Engineering**, **Java/Backend Development**, or **Python & Data Analytics**.
 
 ---
 
